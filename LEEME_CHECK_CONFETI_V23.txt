@@ -1,0 +1,14 @@
+ANIMACIONES ORIGINALES - V23 NUEVO.zip
+
+Archivos originales extraídos sin modificaciones:
+- assets/baucher/animaciones/check-logo-baucher.dat
+- assets/baucher/animaciones/confetti-yape.dat
+
+Archivos .json de referencia: las dos animaciones anteriores decodificadas como Lottie JSON.
+La app V23 usaba una rutina interna de Base64+XOR para leer los .dat;
+la extracción se ha validado reproduciendo esa lectura y parseando el JSON.
+
+Se han añadido los dos .dat al proyecto local en sus rutas originales.
+NO se modificó ni activó la pantalla de confirmación de pagos ni se
+creó ningún comprobante nuevo. Para mostrarlos, hace falta conectar el
+reproductor de animaciones en una pantalla de prueba identificada como DEMO.

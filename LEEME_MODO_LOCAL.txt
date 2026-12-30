@@ -1,0 +1,33 @@
+XPRESS - APP COMPLETA EN MODO LOCAL (DEMO)
+
+CONTENIDO
+- Se conservaron los archivos, pantallas, rutas, estilos e imagenes del ZIP previo.
+- Se sustituyo solo el servicio de registro, verificacion e inicio de sesion por datos locales.
+- No se incluye backend, API operativa ni base de datos remota.
+- No se eliminan pantallas ni se redirige directamente a Home.
+
+COMO ENTRAR
+1. Abre la app desde un servidor local. Sin cuenta previa, aparece la pantalla original de bienvenida/registro.
+2. Rellena el nombre, un correo DE PRUEBA admitido por el formulario y 9 digitos de telefono DE PRUEBA.
+3. Avanza a la pantalla de verificacion; introduce CUALQUIER codigo de 6 digitos (por ejemplo, 123456). No llega ningun SMS real.
+4. Crea y repite un PIN DE PRUEBA de 6 digitos (distinto de 000000).
+5. En la pantalla original de inicio de sesion, usa ese mismo PIN para entrar.
+6. Al cerrar sesion, podras volver a ingresar con el PIN de prueba.
+
+NO USES TU CLAVE REAL, DOCUMENTOS NI DATOS PERSONALES. NO ES AUTENTICACION REAL.
+La cuenta local se conserva solo en localStorage de este navegador; borrarlo restablece la demostracion.
+
+TERMUX (Android)
+pkg install python -y
+unzip XPRESS_LOCAL_CON_PANTALLAS.zip
+cd XPRESS_LOCAL_COMPLETA
+python SERVIDOR_LOCAL.py
+Abre http://localhost:8765 en el navegador.
+
+LIMITACIONES
+- No simula pagos, SMS, transferencias, operaciones bancarias ni verificaciones reales.
+- Algunas funciones y recursos de pantallas interiores pueden requerir servicios externos
+  y no funcionaran sin backend.
+- El ZIP recibido ya tenia recursos externos no descargados.
+- Es Angular compilado, no el fuente original TypeScript.
+- El modo local es una demostracion visual y de navegacion, no una app de produccion.

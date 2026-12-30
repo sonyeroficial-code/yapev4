@@ -1,0 +1,18 @@
+XPRESS LOCAL - CHECK Y CONFETI CONECTADOS DESDE V23
+
+Origen: V23 NUEVO .zip (mismas animaciones de los billetes).
+Se han conservado los originales .dat y agregado los Lottie originales .json.
+La app Angular incluye su propio reproductor Lottie. Se han incrustado
+los JSON para reproducirlos sin peticiones de red (CSP connect-src none).
+
+UBICACION: Voucher de Yape creado en el flujo de demostracion local.
+ - Check original: ocupa el lugar del logo superior durante la animacion.
+ - Confeti original: componente existente de confeti a pantalla completa.
+ - Los vouchers de movimientos historicos no reciben el nuevo check.
+ - Se respeta la preferencia de movimiento reducido del telefono.
+ - El logo usa el WebP local de Yape (ya estaba en el ZIP).
+ - No se han editado otros bancos, pantallas, banners ni billetes.
+
+IMPORTANTE: Es una simulacion local SIN pagos ni transacciones reales.
+El efecto visual no acredita una transferencia ni una recarga.
+El proyecto no tiene API ni base de datos funcional.

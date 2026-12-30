@@ -1,0 +1,9 @@
+XPRESS LOCAL — Ajuste exclusivo para la vista previa de Acode
+
+- Se desactivo el aviso "Navegador Incompatible" en el frontend local.
+- Se desactivo la exigencia de instalar la PWA para abrir el frontend local.
+- Se conservan las pantallas, rutas, estilos, imagenes y el flujo de registro y PIN.
+- No se habilitaron APIs ni bases de datos, pagos, SMS o transferencias.
+
+Abre index.html desde el servidor local incluido, o usa la vista previa de Acode si soporta modulos ES y rutas SPA.
+Si Acode muestra una version anterior, cierra esa vista y vuelve a abrir la nueva carpeta o recarga borrando cache.

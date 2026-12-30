@@ -1,0 +1,12 @@
+BANNERS DEL HOME DE XPRESS - MODO LOCAL
+
+Los cuatro banners de alta calidad se encuentran en yape/images/banners/local/
+recargar_transportes.webp — Recargar Transportes
+aprende_con_yape.webp — Aprende con Yape
+unidos_por_el_norte.webp — Unidos por el Norte
+resumen_2026.webp — Tu resumen del año 2026
+
+Se conectaron al carrusel original de HOME, que rota cada 3 segundos.
+No se alteraron otras pantallas, API ni la base de datos.
+El JavaScript compilado modificado es chunk-4NZM4TQY.js.
+Para pruebas locales, abre el index.html de esta nueva carpeta a través de un servidor local.

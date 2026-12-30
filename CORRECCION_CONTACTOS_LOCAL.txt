@@ -1,0 +1,22 @@
+CORRECCIÓN — LISTA DE CONTACTOS EN MODO LOCAL
+
+Se conservan todas las pantallas, el orden de navegación, el diseño y la
+verificación de seis dígitos de la versión anterior.
+
+Causa: el servicio interno de contactos intentaba acceder a la API externa
+a pesar de que el usuario había ingresado con una cuenta local de prueba.
+Esto mostraba el aviso: «No se pudieron cargar tus contactos».
+
+Corrección: cuando la sesión termina en .demo, el servicio de contactos
+usa exclusivamente los contactos almacenados en este navegador. No intenta
+cargar, migrar, guardar ni borrar contactos en un servidor remoto.
+Las listas de ejemplo que ya presenta la app no se han eliminado.
+
+No se usa la agenda real del dispositivo ni se conectan APIs ni bases de
+datos. Los datos agregados en esta demo solo viven en el navegador.
+
+Nota: el test de sintaxis y la integridad del ZIP son satisfactorios, pero
+no fue posible abrir Acode en este entorno para una prueba visual.
+
+IMPORTANTE: descomprime en una carpeta nueva y abre su index.html;
+no mezcles archivos de diferentes versiones.

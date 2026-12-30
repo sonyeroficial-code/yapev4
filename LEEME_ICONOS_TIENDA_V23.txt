@@ -1,0 +1,10 @@
+ICONOS HOME Y ANIMACION TIENDA ORIGINALES DE V23
+- Icono Gaming original: prom-2.jpg (mando de juego)
+- Icono Recargar Transportes original: prom-5.jpg (autobus)
+- Animation Tienda: Animacion_Tienda_Cyber.json, integramente recuperada de V23.
+- Dibujos del Home reducidos: de 78% a 60% del cuadro en iconos normales, 68% en el boton Ver todo.
+- Los cuadros blancos y distribucion quedan exactamente iguales.
+- La animacion Tienda usa el mismo motor Lottie empaquetado en V23, solo en el Home.
+- En caso de movimiento reducido o error, queda visible el SVG estatico de Tienda.
+- Se conservo el resto del proyecto (check, confeti, billetes, anuncios, banners).
+- Aplicacion local de demostracion, no permite pagos reales.

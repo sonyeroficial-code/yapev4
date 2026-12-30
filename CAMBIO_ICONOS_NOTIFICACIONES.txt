@@ -1,0 +1,9 @@
+XPRESS LOCAL - ICONOS REVISADOS DESDE V23 NUEVO
+
+Yape: se usa el archivo original assets/LogoYapeCuadrado.svg extraido del ZIP V23 NUEVO, copiado sin modificaciones a assets/notificaciones/LogoYapeCuadrado_V23.svg.
+
+BCP, Interbank y BBVA: V23 NUEVO contiene esos nombres en codigo, pero no sus imagenes independientes. Se mantienen los recursos locales de XPRESS incluidos en la version anterior. No provienen de V23 NUEVO.
+
+Izipay: V23 NUEVO no incluye un logo de Izipay, y el archivo local sigue siendo un marcador de texto provisional. No se debe presentar como logo oficial.
+
+No se alteraron las pantallas ni se agregaron conexiones API o base de datos.

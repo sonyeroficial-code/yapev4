@@ -1,0 +1,48 @@
+PLUS V26 - ACCESO REMOTO (NO DEMO LOCAL)
+
+ORIGEN: XPRESS_LOCAL_LOGIN_BOTONES_BAJADOS_V24 + registro 3 pasos V25.
+
+- Firebase detectado en V10: login-48d79. Se utiliza la misma instancia con
+  colecciones separadas: plusHandles, plusUsers, plusLicenses, plusLegacyDevices.
+- NO se edita ni publica la V10 anterior.
+- Crear cuenta: ID vendedor, usuario, contraseña, correo opcional; después
+  saldo de SIMULACIÓN, nombre y número; finalmente el PIN local.
+- El botón Crear verifica vendedor y usuario en Firestore. Si la consulta falla
+  se informa el error y NO se permite registro ficticio.
+- La cuenta se crea con Firebase Authentication al confirmar el PIN. Se usa
+  correo técnico reservado para el inicio por usuario; el correo de contacto
+  es opcional y se guarda solo como dato de perfil.
+- El PIN se guarda solo en el dispositivo como hash PBKDF2 con salt.
+- Los nuevos usuarios PLUS tienen todas las marcas de agua por defecto.
+- Cuenta V10 con approved:true y authManaged:true puede verificarse de manera
+  segura a través de Firebase Authentication.
+
+PENDIENTE DE CONFIGURAR EN EL PROYECTO FIREBASE (NO SE PUEDE DESDE UN ZIP):
+  1. Verificar que Firebase Authentication / Email-Password esté activado.
+  2. Fusionar las reglas de plusHandles, plusUsers, plusLicenses, plusLegacyDevices con las reglas
+     existentes (ver REGLAS_FIRESTORE_PLUS_V26.txt). Nunca sustituir las reglas
+     de V10 sin revisar.
+  3. Probar los permisos en Firebase Emulator o un proyecto de pruebas.
+  4. Conectar el bot de Telegram para escribir plusLicenses usando Admin SDK
+     (no entregar llaves privadas a la aplicación).
+  5. Para usuarios antiguos con authManaged:false, integrar el Worker V10 para
+     comprobar credenciales de forma segura. No es seguro comparar contraseñas
+     antiguas en un cliente web ni asumir autenticación sin servidor.
+
+IMPORTANTE: Ningún ZIP puede configurar reglas ni un bot remoto por sí solo.
+La app NO debe permitir acceso local alternativo si falla Firebase.
+El saldo introducido es de simulación: NO se conecta a cuentas bancarias.
+El token JWT con sufijo .ui-only solo comunica marcas de agua al Angular
+original; no es credencial verificable para API, cobro o licencia premium.
+Si no se publican las reglas o se bloquea el servidor, el registro da error.
+
+V10 antiguos authManaged:true: los dispositivos nuevos cambian contraseña Auth y
+guardan su nuevo dispositivo en plusLegacyDevices; jamás cambian users.deviceId.
+
+V10 antiguos authManaged:true: los dispositivos nuevos cambian contraseña Auth y
+guardan su nuevo dispositivo en plusLegacyDevices; jamás cambian users.deviceId.
+
+V10 antiguos authManaged:true: los dispositivos nuevos cambian contraseña Auth y
+guardan su nuevo dispositivo en plusLegacyDevices; jamás cambian users.deviceId.
+
+ACTUALIZACIÓN V27: lee LEEME_PLUS_FIREBASE_V27.txt para compatibilidad V10.

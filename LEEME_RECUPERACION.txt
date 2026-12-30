@@ -1,0 +1,27 @@
+XPRESS LOCAL - RECUPERAR ARCHIVOS ORIGINALES DE LOS ENLACES PUBLICOS
+
+Este ZIP conserva la ultima app local (pantallas, registro, PIN, contactos, billetes, recursos optimizados).
+Se ha agregado RECUPERAR_RECURSOS.py para descargar los 15 recursos externos que faltan.
+
+IMPORTANTE:
+- Este ZIP AUN NO contiene los 15 archivos faltantes. Este entorno no pudo descargar los binarios.
+- 6 tutoriales, 3 sonidos y bundle.gz SI aparecen publicados en los repositorios publicos.
+- Las 5 imagenes de notificaciones estan referenciadas en Cloudinary, pero su acceso no se ha podido comprobar.
+- El script solo descarga archivos de imagen/sonido/paquete de animacion publicos (NO API, NO base de datos).
+- No inventa archivos: si un enlace falla, el recurso quedara PENDIENTE y el informe explicara cual.
+
+INSTRUCCIONES EN TERMUX (despues de EXTRAER el ZIP en una carpeta):
+    pkg install python -y
+    cd XPRESS_LOCAL_COMPLETA
+    python RECUPERAR_RECURSOS.py
+
+Si tu carpeta no esta en el directorio actual, entra en ella usando cd con su ruta real.
+El script descarga, valida el formato y ajusta las referencias locales del JS solo al disponer de los recursos.
+Produce XPRESS_LOCAL_CON_RECURSOS_RECUPERADOS.zip en la carpeta superior.
+Lee el informe XPRESS_LOCAL_COMPLETA/RESULTADO_RECUPERACION.txt para comprobar exactamente cuantos recupero.
+
+FUENTES
+- App original: https://ypfk-xpress.vercel.app/
+- Tutoriales: https://github.com/xyz003obed-png/resources/tree/main/tutorial
+- Sonidos y paquete: https://github.com/arcdn-network/resource
+- Imagenes de notificaciones: https://res.cloudinary.com/dxn4w2nxq/image/upload/v1769139916/

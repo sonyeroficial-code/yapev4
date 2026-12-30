@@ -1,0 +1,69 @@
+{
+  "origen": "V23 NUEVO .zip y 4 banners enviados en esta conversación",
+  "seleccion": "Configuración → Diseño → Mostrar anuncio → Anuncio",
+  "tipo": "Anuncios promocionales para comprobantes del modo local, sin datos bancarios",
+  "anuncios": [
+    {
+      "id": "v23-antojitos",
+      "title": "Antojitos de otro planeta",
+      "img": "assets/pantallas/voucher/anuncios/voucher-anuncio-antojitos-v218.webp"
+    },
+    {
+      "id": "v23-huariques",
+      "title": "Huariques cerca de ti",
+      "img": "assets/pantallas/voucher/anuncios/voucher-anuncio-huariques-v218.webp"
+    },
+    {
+      "id": "v23-laive",
+      "title": "Laive – Pack mixto",
+      "img": "assets/pantallas/voucher/anuncios/voucher-anuncio-laive-v218.webp"
+    },
+    {
+      "id": "promo-navidad-buses",
+      "title": "Esta Navidad, acorta distancias",
+      "img": "assets/pantallas/voucher/anuncios/promo-navidad-buses.webp"
+    },
+    {
+      "id": "promo-kfc-4-piezas",
+      "title": "KFC – 4 piezas de pollo",
+      "img": "assets/pantallas/voucher/anuncios/promo-kfc-4-piezas.webp"
+    },
+    {
+      "id": "promo-yapea-servicios",
+      "title": "Yapea en cuotas – Servicios",
+      "img": "assets/pantallas/voucher/anuncios/promo-yapea-servicios.webp"
+    },
+    {
+      "id": "promo-dolares",
+      "title": "Aprovecha el tipo de cambio",
+      "img": "assets/pantallas/voucher/anuncios/promo-dolares.webp"
+    }
+  ],
+  "adicional_no_seleccionable": [
+    {
+      "nombre": "Yape Perú (imagen decorativa original)",
+      "ruta": "assets/pantallas/voucher/anuncios/YapePeru.png"
+    }
+  ],
+  "agregar_despues": "Se pueden incorporar más anuncios con nombre y archivo WebP sin rehacer las pantallas.",
+  "cantidad_seleccionable": 7,
+  "nuevos_webp": [
+    {
+      "nombre": "Esta Navidad, acorta distancias",
+      "archivo": "promo-navidad-buses.webp"
+    },
+    {
+      "nombre": "KFC – 4 piezas de pollo",
+      "archivo": "promo-kfc-4-piezas.webp"
+    },
+    {
+      "nombre": "Yapea en cuotas – Servicios",
+      "archivo": "promo-yapea-servicios.webp"
+    },
+    {
+      "nombre": "Aprovecha el tipo de cambio",
+      "archivo": "promo-dolares.webp"
+    }
+  ],
+  "nota": "Anuncios de demostración. No implican promociones vigentes o compra/venta real."
+}

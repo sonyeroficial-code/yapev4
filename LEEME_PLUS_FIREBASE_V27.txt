@@ -1,0 +1,32 @@
+V27 - COMPATIBILIDAD DE USUARIOS V10 Y PLUS
+
+Se mantienen todos los archivos de V26 salvo las correcciones de plus-remote.js,
+las reglas de ejemplo (para eliminar duplicaciones) y esta guía.
+
+CORRECCIONES
+- Búsqueda de usuarios V10 por sellerId y los formatos originales de username
+  y loginUsername (incluidos alias históricos de V10).
+- Cuentas de V10 aprobadas con authManaged:true: acceso verificado con Firebase
+  Authentication. authUid se compara si existe, como en V10.
+- El identificador del documento original V10 se conserva en el vínculo local
+  para verificar nuevamente su aprobación al ingresar con PIN.
+- Se eliminaron helpers y fragmentos duplicados que tenía V26.
+- La primera vinculación V10 -> PLUS configura PIN sin exigir cambio de contraseña;
+  solo cambios posteriores de dispositivo PLUS exigen contraseña nueva.
+- NO se modifica el código, base de datos, aprobación ni deviceId de V10.
+
+LÍMITE REAL: V10 admite cuentas anteriores con authManaged:false y contraseña
+almacenada en el documento users. No es seguro compararla directamente en
+PLUS: para ellas se requiere un endpoint del Worker que verifique sus credenciales
+y proporcione autenticación de Firebase apropiada. El código detecta esas
+cuentas, pero no permite fingir un inicio de sesión válido.
+
+PENDIENTE EN PRODUCCIÓN
+- Fusionar y probar las reglas Firestore (ver REGLAS_FIRESTORE_PLUS_V26.txt)
+  con las reglas existentes, sin reemplazar las reglas actuales de V10.
+- Habilitar/probar Authentication correo/contraseña y validar CORS/rutas.
+- Conectar al bot administrador que escribirá plusLicenses de forma segura.
+- Verificar desde celulares reales un usuario V10 y un registro PLUS nuevo.
+- El token de UI no debe usarse como prueba de licencia o identidad del servidor.
+
+ESTADO: revisión de código y sintaxis aprobadas. Sin prueba de conexión real.

@@ -1,0 +1,9 @@
+V31 - CORRECCIONES ESPECIFICAS DE REGISTRO PLUS
+1) Crear -> registra inmediatamente en Firebase Auth y Firestore (plusHandles, plusUsers status setup).
+2) Continuar en Datos -> actualiza Firestore y activa el perfil PLUS.
+3) Se abre LA PANTALLA ORIGINAL MORADA del teclado de PIN que ya estaba en la app Angular; se confirma dos veces sin enviar PIN a Firebase.
+4) Al crear PIN, solo se guarda un hash salado local y se abre el ingreso normal.
+5) Bot Telegram: para ver PLUS usar /plususuarios (admin) o /misplus (vendedor), si se implemento el Worker V3.28. No aparece en /usuarios ni en /misclientes de V10.
+6) PUBLICAR reglas de Firestore fusionadas desde REGLAS_FIRESTORE_PLUS_V31.txt. Si no estan publicadas la app avisa falta de permisos en lugar de simular un registro.
+7) No se ha desplegado ni modificado Firebase ni el Worker. La V10 no fue modificada.
+IMPORTANTE: Si ya existe Plus_usuario a medio registrar, iniciar sesion con esas credenciales; no crear duplicado.

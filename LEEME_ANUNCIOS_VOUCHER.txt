@@ -1,0 +1,18 @@
+ANUNCIOS DE VOUCHER – XPRESS LOCAL
+
+El selector original de la app ahora contiene 7 anuncios, con sus nombres:
+1. Antojitos de otro planeta
+2. Huariques cerca de ti
+3. Laive – Pack mixto
+4. Esta Navidad, acorta distancias
+5. KFC – 4 piezas de pollo
+6. Yapea en cuotas – Servicios
+7. Aprovecha el tipo de cambio
+
+PARA ELEGIR
+Configuración > Diseño > Mostrar anuncio > Anuncio.
+La opción Aleatorio también incluye los 7 anuncios.
+Los 4 nuevos están convertidos a WebP con ancho máximo de 1080px;
+se ha conservado la proporción completa de cada uno sin recortarlos.
+Sin cambios en las otras pantallas, PIN, billetes, logos ni banners Home.
+Esta app es local para demostración: sin API ni base de datos operativas.

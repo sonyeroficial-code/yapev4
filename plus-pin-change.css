@@ -1,0 +1,19 @@
+/* PLUS V63 - only the PIN change overlay. */
+#plus-pin-change-v63 { position:fixed;inset:0;z-index:2147482000;background:#fff;color:#242424;overflow:auto;font-family:Roboto,Arial,sans-serif; }
+#plus-pin-change-v63 * {box-sizing:border-box;}
+#plus-pin-change-v63 .plus-pin-top { height:66px;display:flex;align-items:center;gap:20px;padding:0 22px;background:#790699;color:white;font-size:21px;font-weight:600;}
+#plus-pin-change-v63 .plus-pin-back {border:0;background:transparent;color:white;font-size:32px;width:42px;height:48px;}
+#plus-pin-change-v63 .plus-pin-body {max-width:420px;padding:6px 18px 28px;margin:auto;text-align:center;display:flex;flex-direction:column;align-items:center;}
+#plus-pin-change-v63 .plus-pin-hero {width:calc(100% + 36px);max-width:none;height:200px;object-fit:cover;object-position:center;}
+#plus-pin-change-v63 h2 {margin:8px 0 4px;font-size:24px;font-weight:700;}
+#plus-pin-change-v63 p {margin:8px 0;font-size:14px;line-height:1.35;color:#555;}
+#plus-pin-change-v63 .plus-pin-dots {display:flex;justify-content:center;gap:15px;padding:15px 0 3px;}
+#plus-pin-change-v63 .plus-pin-dot {width:15px;height:15px;border-radius:50%;border:2px solid #790699;background:white;}
+#plus-pin-change-v63 .plus-pin-dot.filled {background:#790699;}
+#plus-pin-change-v63 .plus-pin-feedback {height:25px;min-height:25px;color:#b42b54;font-weight:500;}
+#plus-pin-change-v63 .plus-pin-keypad {display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:320px;}
+#plus-pin-change-v63 .plus-pin-keypad button {background:#f3ebf7;border:0;border-radius:13px;height:51px;min-height:51px;font-size:25px;font-weight:500;color:#47115a;cursor:pointer;touch-action:manipulation;}
+#plus-pin-change-v63 .plus-pin-keypad button:active {background:#e1d0ee;}
+#plus-pin-change-v63 .plus-pin-keypad button:disabled {opacity:.5;}
+#plus-pin-change-v63 .plus-pin-caption {font-size:12px;color:#666;margin-top:16px;}
+@media(max-height:640px){#plus-pin-change-v63 .plus-pin-top{height:52px;}#plus-pin-change-v63 .plus-pin-hero{height:82px;}#plus-pin-change-v63 .plus-pin-keypad button{height:45px;min-height:45px;}#plus-pin-change-v63 .plus-pin-body{padding-top:3px;}}

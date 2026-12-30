@@ -1,0 +1,21 @@
+XPRESS LOCAL - BILLETES CONECTADOS AL COMPROBANTE (VERSION DEMO)
+
+Se corrigio el componente Angular app-voucher en chunk-IC55P4ND.js.
+Antes buscaba /characters/1.webp, /characters/10.webp, etc.
+Ahora usa los 10 WebP de V23 que ya existen en assets/pantallas/voucher/billetes/.
+
+Rangos de monto (S/) y billete:
+0 a menos de 10: Francisco Bolognesi
+10 a menos de 20: Jose Quinones
+20 a menos de 35: Miguel Grau
+35 a menos de 50: Andres Avelino Caceres
+50 a menos de 75: Abraham Valdelomar
+75 a menos de 100: Maria Parado de Bellido
+100 a menos de 150: Pedro Paulet
+150 a menos de 200: Jose Olaya
+200 a menos de 350: Santa Rosa de Lima
+350 en adelante: Alfonso Ugarte
+
+Se conserva la pantalla, su posicion original para personaje, login, PIN y modo local.
+Se utiliza el componente y la configuracion Mostrar Personajes Historicos existente.
+Son elementos de una aplicacion demo, no comprobantes de pagos reales.

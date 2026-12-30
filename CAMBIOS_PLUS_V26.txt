@@ -1,0 +1,5 @@
+Modificados: index.html, chunk-4NZM4TQY.js, plus-registro.js, plus-registro.css
+Agregados: plus-remote.js, plus-acceso.js, LEEME_PLUS_FIREBASE_V26.txt, REGLAS_FIRESTORE_PLUS_V26.txt, CAMBIOS_PLUS_V26.txt
+Eliminados: modo-local.js (simulación local), REGISTRO_PLUS_V25_NOTAS.txt (guía obsoleta de demostración).
+El resto de recursos del ZIP original se copian sin alteración.
+V10 NUEVO zip es solo referencia: no modificado.

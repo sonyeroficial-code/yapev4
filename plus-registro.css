@@ -1,0 +1,66 @@
+/* V25: solo las dos etapas nuevas de alta PLUS. No toca portada ni pantallas de bancos. */
+#plus-registration-v25 {position:fixed;inset:0;z-index:2147482500;overflow-y:auto;overscroll-behavior:contain;background:#fef7ff;color:#35283e;font-family:Roboto,Arial,sans-serif;-webkit-overflow-scrolling:touch;box-sizing:border-box}
+#plus-registration-v25 *{box-sizing:border-box}
+#plus-registration-v25 .plus-header{background:#790699;color:white;padding: max(34px,env(safe-area-inset-top)) 24px 25px}
+#plus-registration-v25 .plus-top{display:flex;align-items:center;gap:15px}
+#plus-registration-v25 .plus-back{background:transparent;border:0;color:white;font-size:38px;line-height:1;cursor:pointer;min-width:30px;padding:0}
+#plus-registration-v25 h1{margin:0;font-size:25px;font-weight:700}
+#plus-registration-v25 .plus-head-note{font-size:14px;color:#ead7ed;margin:17px 0 0;line-height:1.4}
+#plus-registration-v25 .plus-steps{display:flex;gap:8px;padding:18px 0 0}
+#plus-registration-v25 .plus-steps span{height:5px;border-radius:8px;background:#ffffff55;flex:1}
+#plus-registration-v25 .plus-steps span.active{background:#03c3b6}
+#plus-registration-v25 .plus-body{padding:30px 24px 36px;max-width:550px;margin:0 auto}
+#plus-registration-v25 label{display:block;font-size:15px;color:#614d62;margin:0 0 7px}
+#plus-registration-v25 .plus-field{margin-bottom:22px}
+#plus-registration-v25 input{display:block;width:100%;min-height:48px;font-size:18px;border:0;border-bottom:1px solid #777;background:transparent;color:#28202d;border-radius:0;padding:10px 2px;outline:none;font-family:inherit}
+#plus-registration-v25 input:focus{border-bottom:2px solid #790699}
+#plus-registration-v25 input::placeholder{color:#a69cab}
+#plus-registration-v25 .plus-hint{display:block;font-size:12px;color:#8a7893;margin-top:6px}
+#plus-registration-v25 .plus-error{color:#b91c1c;font-weight:500;font-size:13px;margin:-4px 0 12px;min-height:17px}
+#plus-registration-v25 .plus-action{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;width:100%;background:#08c4b7;border:0;border-radius:8px;color:#fff;font:700 18px Roboto,Arial,sans-serif;cursor:pointer}
+#plus-registration-v25 .plus-action:disabled{opacity:.85;cursor:default}
+#plus-registration-v25 .plus-action.duplicate{background:#c93f46}
+#plus-registration-v25 .plus-spinner{display:none;width:17px;height:17px;border:2px solid #fff6;border-top-color:#fff;border-radius:50%;animation:plus-spin .8s linear infinite}
+#plus-registration-v25 .plus-action.loading .plus-spinner{display:inline-block}
+@keyframes plus-spin{to{transform:rotate(360deg)}}
+#plus-registration-v25 .plus-footer{margin:18px auto 0;max-width:500px;text-align:center;color:#7c6885;font-size:12px;line-height:1.5}
+#plus-registration-v25 .plus-hidden{display:none}
+@media(max-height:700px){#plus-registration-v25 .plus-header{padding-top:18px;padding-bottom:16px}#plus-registration-v25 .plus-body{padding-top:18px}#plus-registration-v25 .plus-field{margin-bottom:14px}}
+
+/* Acceso por Firebase en un dispositivo sin PIN local. */
+/* V25: solo las dos etapas nuevas de alta PLUS. No toca portada ni pantallas de bancos. */
+#plus-access-v26 {position:fixed;inset:0;z-index:2147482500;overflow-y:auto;overscroll-behavior:contain;background:#fef7ff;color:#35283e;font-family:Roboto,Arial,sans-serif;-webkit-overflow-scrolling:touch;box-sizing:border-box}
+#plus-access-v26 *{box-sizing:border-box}
+#plus-access-v26 .plus-header{background:#790699;color:white;padding: max(34px,env(safe-area-inset-top)) 24px 25px}
+#plus-access-v26 .plus-top{display:flex;align-items:center;gap:15px}
+#plus-access-v26 .plus-back{background:transparent;border:0;color:white;font-size:38px;line-height:1;cursor:pointer;min-width:30px;padding:0}
+#plus-access-v26 h1{margin:0;font-size:25px;font-weight:700}
+#plus-access-v26 .plus-head-note{font-size:14px;color:#ead7ed;margin:17px 0 0;line-height:1.4}
+#plus-access-v26 .plus-steps{display:flex;gap:8px;padding:18px 0 0}
+#plus-access-v26 .plus-steps span{height:5px;border-radius:8px;background:#ffffff55;flex:1}
+#plus-access-v26 .plus-steps span.active{background:#03c3b6}
+#plus-access-v26 .plus-body{padding:30px 24px 36px;max-width:550px;margin:0 auto}
+#plus-access-v26 label{display:block;font-size:15px;color:#614d62;margin:0 0 7px}
+#plus-access-v26 .plus-field{margin-bottom:22px}
+#plus-access-v26 input{display:block;width:100%;min-height:48px;font-size:18px;border:0;border-bottom:1px solid #777;background:transparent;color:#28202d;border-radius:0;padding:10px 2px;outline:none;font-family:inherit}
+#plus-access-v26 input:focus{border-bottom:2px solid #790699}
+#plus-access-v26 input::placeholder{color:#a69cab}
+#plus-access-v26 .plus-hint{display:block;font-size:12px;color:#8a7893;margin-top:6px}
+#plus-access-v26 .plus-error{color:#b91c1c;font-weight:500;font-size:13px;margin:-4px 0 12px;min-height:17px}
+#plus-access-v26 .plus-action{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;width:100%;background:#08c4b7;border:0;border-radius:8px;color:#fff;font:700 18px Roboto,Arial,sans-serif;cursor:pointer}
+#plus-access-v26 .plus-action:disabled{opacity:.85;cursor:default}
+#plus-access-v26 .plus-action.duplicate{background:#c93f46}
+#plus-access-v26 .plus-spinner{display:none;width:17px;height:17px;border:2px solid #fff6;border-top-color:#fff;border-radius:50%;animation:plus-spin .8s linear infinite}
+#plus-access-v26 .plus-action.loading .plus-spinner{display:inline-block}
+@keyframes plus-spin{to{transform:rotate(360deg)}}
+#plus-access-v26 .plus-footer{margin:18px auto 0;max-width:500px;text-align:center;color:#7c6885;font-size:12px;line-height:1.5}
+#plus-access-v26 .plus-hidden{display:none}
+@media(max-height:700px){#plus-access-v26 .plus-header{padding-top:18px;padding-bottom:16px}#plus-access-v26 .plus-body{padding-top:18px}#plus-access-v26 .plus-field{margin-bottom:14px}}
+
+/* V58: Native email-only and titular/correo forms have been superseded by PLUS.
+   Keep the native welcome and six-digit PIN keypad visible. */
+app-register:has(input#titular) .bg-auth,
+app-register:has(input#titular) .bg-yape-form,
+app-register:has(input#email):not(:has(input#titular)) .bg-yape-form {
+  visibility: hidden !important;
+}

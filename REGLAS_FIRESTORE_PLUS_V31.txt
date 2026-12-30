@@ -1,0 +1,57 @@
+REGLAS FIRESTORE PLUS V31 - IMPRESCINDIBLE PUBLICAR EN FIREBASE ANTES DE REGISTRAR
+ESTO ES UN FRAGMENTO PARA FUSIONAR, NO REEMPLAZAR LAS REGLAS DE V10.
+La pantalla Crear registra en Firebase Auth y en plusHandles + plusUsers(status=setup).
+La pantalla Datos actualiza plusUsers(status=active). El PIN se guarda solo local.
+
+FRAGMENTO PARA REVISAR Y FUSIONAR EN Firestore Security Rules.
+NO reemplaza las reglas de V10; requiere integrarse dentro de service cloud.firestore / match /databases/{database}/documents.
+
+match /plusHandles/{handle} {
+  allow get: if true; // consulta de disponibilidad; solo uid, username, sellerId.
+  allow list: if false;
+  allow create: if request.auth != null
+    && request.resource.data.keys().hasOnly(['uid','username','sellerId','createdAt'])
+    && request.resource.data.uid == request.auth.uid
+    && request.resource.data.username == handle;
+  allow update, delete: if false;
+}
+match /plusUsers/{uid} {
+  allow get: if request.auth != null && request.auth.uid == uid;
+  allow list: if false;
+  allow create: if request.auth != null && request.auth.uid == uid
+    && request.resource.data.keys().hasOnly(['username','loginUsername','sellerId','authUid','source','status','contactEmail','deviceId','createdAt'])
+    && request.resource.data.authUid == uid
+    && request.resource.data.source == 'Plus'
+    && request.resource.data.status == 'setup';
+  allow update: if request.auth != null && request.auth.uid == uid
+    && (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['deviceId','passwordChangedAt'])
+      || (resource.data.status == 'setup'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['titular','phone','saldoInicial','status'])
+          && request.resource.data.status == 'active'
+          && request.resource.data.titular is string
+          && request.resource.data.phone is string
+          && request.resource.data.saldoInicial is number));
+  allow delete: if false;
+}
+match /plusLicenses/{uid} {
+  allow get: if request.auth != null && request.auth.uid == uid;
+  allow list: if false;
+  allow write: if false; // únicamente servidor/bot con Admin SDK.
+}
+
+NOTA: El cliente web no puede crear ni renovar licencias; se usan
+credenciales de servicio SÓLO en el backend. Comprueba que no haya una
+regla catch-all previa que haga públicas las colecciones PLUS.
+
+
+
+
+
+match /plusLegacyDevices/{uid} {
+  allow get: if request.auth != null && request.auth.uid == uid;
+  allow list: if false;
+  allow create, update: if request.auth != null && request.auth.uid == uid
+    && request.resource.data.keys().hasOnly(['deviceId','source','updatedAt'])
+    && request.resource.data.source == 'Yape';
+  allow delete: if false;
+}

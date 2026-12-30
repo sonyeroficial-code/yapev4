@@ -1,0 +1,21 @@
+XPRESS LOCAL – CORRECCION DE CARGA EN ACODE
+
+- Rutas del index.html adaptadas a subcarpetas, sin cambiar la navegacion original.
+- Se detiene la actualizacion automatica de service workers anteriores.
+- Se desregistran solamente service workers antiguos de Angular de esta app.
+- Se evita reutilizar JS/HTML viejo en el servidor local incluido.
+- Si la app se queda vacia, hace un unico reintento automatico. Si aun no carga,
+  muestra un boton Reintentar en vez de dejar el fondo morado indefinidamente.
+- No se eliminaron ni reordenaron las pantallas, rutas ni datos de prueba locales.
+- La app sigue sin API ni base de datos, tal como solicitaste.
+
+USO EN ACODE:
+1. Extraer el ZIP NUEVO en una carpeta NUEVA (no mezclar con el ZIP viejo).
+2. Abrir index.html de esta nueva carpeta en Acode.
+3. Si Acode ofrece vista previa y esta no carga, usar servidor local en Termux:
+   cd XPRESS_LOCAL_COMPLETA
+   python SERVIDOR_LOCAL.py
+   http://localhost:8765/
+
+La app se basa en JavaScript compilado de Angular. No se pudo confirmar visualmente
+el comportamiento en el WebView real de tu Acode; puede requerir el servidor HTTP.

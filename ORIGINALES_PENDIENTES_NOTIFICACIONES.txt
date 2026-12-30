@@ -1,0 +1,4 @@
+assets/notificaciones/bcp_rtkad0.webp
+assets/notificaciones/interbank_wrdgas.webp
+assets/notificaciones/bbva_bkoghv.webp
+assets/notificaciones/izipay_so0fd1.webp

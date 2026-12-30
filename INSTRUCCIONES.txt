@@ -1,0 +1,30 @@
+XPRESS - FRONTEND EXTRAIDO (SIN API / SIN BASE DE DATOS)
+
+QUE INCLUYE
+- index.html, hojas de estilos, JavaScript compilado, pantallas y rutas presentes en el ZIP original.
+- Imagenes, SVG, iconos, fuentes, videos y manifiesto local disponibles.
+- Los modulos Yape, BCP, IBK, BBVA y otros recursos que se lograron recuperar.
+
+QUE NO INCLUYE
+- Ninguna base de datos ni backend (no estaban en el ZIP original).
+- Servicios de API, integraciones de anuncios, SDK publicitarios ni service worker.
+- Credenciales ni funcionalidades reales de autenticacion, pagos o transferencias.
+- Recursos que el extractor original no pudo descargar.
+
+MODO LOCAL / SEGURIDAD
+index.html incluye una politica de seguridad que bloquea conexiones a APIs y WebSockets
+(connect-src 'none'). Las operaciones que dependian de un servidor NO funcionan.
+No se inventaron pantallas ni contenidos faltantes.
+
+PARA ABRIR EN TERMUX
+1. Descomprime todo el ZIP conservando las carpetas.
+2. Entra a la carpeta xpress_frontend_sin_api.
+3. Ejecuta: python -m http.server 8080
+4. Abre en el navegador: http://localhost:8080
+Nota: abrir index.html como file:// puede fallar por los modulos JS; usa servidor local.
+
+LIMITACIONES IMPORTANTES
+Es codigo compilado, no un proyecto Angular editable desde TypeScript original.
+El extractor reporto 42 recursos fallidos; no es posible afirmar que sean solo cinco.
+Pantallas protegidas por login o dependientes de datos remotos pueden no mostrarse
+sin el backend y no se garantiza la navegacion completa de todas las pantallas.

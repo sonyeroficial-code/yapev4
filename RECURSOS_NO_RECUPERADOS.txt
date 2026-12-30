@@ -1,0 +1,44 @@
+Recursos reportados como fallidos por el extractor original (no son necesariamente 42 archivos necesarios para la app):
+
+1. / — Modo navegador: Could not find Chrome (ver. 148.0.7778.97). This can occur if either
+2. /audio/yape.mp3 — El servidor devolvió HTML en lugar del recurso
+3. /audio/plin.mp3 — El servidor devolvió HTML en lugar del recurso
+4. /audio/notificacion.mp3 — El servidor devolvió HTML en lugar del recurso
+5. /tesseract.js — HTTP 404
+6. /src/index.js — HTTP 404
+7. /dist/tesseract.min.js — HTTP 404
+8. /src/worker/node/index.js — HTTP 404
+9. /src/worker/browser/index.js — HTTP 404
+10. /expect.js — HTTP 404
+11. /naptha/tesseract.js — El servidor devolvió HTML en lugar del recurso
+12. /file/phprbhm9n2cnnle/Yape_Fake.apk — El servidor devolvió HTML en lugar del recurso
+13. /global.css — HTTP 404
+14. /yape_nntnhy.webp — El servidor devolvió HTML en lugar del recurso
+15. /interbank_wrdgas.webp — El servidor devolvió HTML en lugar del recurso
+16. /bbva_bkoghv.webp — El servidor devolvió HTML en lugar del recurso
+17. /bcp_rtkad0.webp — El servidor devolvió HTML en lugar del recurso
+18. /izipay_so0fd1.webp — El servidor devolvió HTML en lugar del recurso
+19. /tutorial/iphone_1.webp — El servidor devolvió HTML en lugar del recurso
+20. /tutorial/android_1.webp — El servidor devolvió HTML en lugar del recurso
+21. /tutorial/iphone_2.webp — El servidor devolvió HTML en lugar del recurso
+22. /tutorial/android_2.webp — El servidor devolvió HTML en lugar del recurso
+23. /tutorial/iphone_3.webp — El servidor devolvió HTML en lugar del recurso
+24. /tutorial/android_3.webp — El servidor devolvió HTML en lugar del recurso
+25. /350.webp — El servidor devolvió HTML en lugar del recurso
+26. /200.webp — El servidor devolvió HTML en lugar del recurso
+27. /150.webp — El servidor devolvió HTML en lugar del recurso
+28. /100.webp — El servidor devolvió HTML en lugar del recurso
+29. /75.webp — El servidor devolvió HTML en lugar del recurso
+30. /50.webp — El servidor devolvió HTML en lugar del recurso
+31. /35.webp — El servidor devolvió HTML en lugar del recurso
+32. /20.webp — El servidor devolvió HTML en lugar del recurso
+33. /10.webp — El servidor devolvió HTML en lugar del recurso
+34. /1.webp — El servidor devolvió HTML en lugar del recurso
+35. /foo.txt — El servidor devolvió HTML en lugar del recurso
+36. /captura-qr.jpg — HTTP 404
+37. /Voucher.png — HTTP 404
+38. /%7D)(o)%7D/api/oembed.json — HTTP 404
+39. /Iterator.prototype.map — HTTP 404
+40. /outstream.min.js — HTTP 404
+41. /outstream.min.css — HTTP 404
+42. /custom.elements.min.js — HTTP 404
